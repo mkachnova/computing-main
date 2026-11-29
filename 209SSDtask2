@@ -1,0 +1,26 @@
+people = []
+
+for i in range(5):
+    print("Person", i)
+
+    height = float(input("Enter height in metres: "))
+    weight = float(input("Enter weight in kg: "))
+
+    bmi = (weight / (height * height))
+
+    person = {
+        "height": height,
+        "weight": weight,
+        "bmi": bmi
+    }
+
+    people.append(person)
+
+print("All the records")
+
+for i in range(5):
+    print("Person", i)
+    print("Height:", people[i]["height"])
+    print("Weight:", people[i]["weight"])
+    print("BMI:", round(people[i]["bmi"], 2))
+    print()
