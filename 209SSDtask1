@@ -7,12 +7,15 @@ people = [
 ]
 
 for i in range(5):
-    people[i]["BMI"] = round(
-        people[i]["weight"] / (people[i]["height"] ** 2), 2
-    )
+    height = people[i]["height"]
+    weight = people[i]["weight"]
+
+    bmi = weight / (height * height)
+
+    people[i]["bmi"] = round(bmi, 2)
 
     print("Person", i)
-    print("Height:", people[i]["height"])
-    print("Weight:", people[i]["weight"])
-    print("BMI:", people[i]["BMI"])
+    print("Height:", height)
+    print("Weight:", weight)
+    print("BMI:", people[i]["bmi"])
     print()
