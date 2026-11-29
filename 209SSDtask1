@@ -18,4 +18,4 @@ for i in range(5):
     print("Height:", height)
     print("Weight:", weight)
     print("BMI:", people[i]["bmi"])
-    print()
+    print() 
